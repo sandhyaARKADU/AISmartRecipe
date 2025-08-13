@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartRecipe</title>
+</head>
+<body>
+    <h1>Welcome to SmartRecipe!</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label>Ingredients:</label>
+        <input type="text" name="ingredients" placeholder="e.g. tomato, pasta">
+        <button type="submit">Get Recipes</button>
+    </form>
+</body>
+</html>

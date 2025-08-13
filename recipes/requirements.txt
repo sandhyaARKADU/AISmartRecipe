@@ -1,0 +1,10 @@
+Django>=4.2,<5
+djangorestframework>=3.14
+openai>=1.0.0
+python-dotenv>=1.0.0
+htmx.org>=1.9.0
+markdown2>=2.4.0
+Flask
+openai
+python-dotenv
+
